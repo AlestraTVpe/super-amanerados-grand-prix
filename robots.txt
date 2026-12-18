@@ -1,0 +1,9 @@
+# Copyright 2026 Alestra TV. Reservation of AI/data-mining access.
+# Only effective for compliant crawlers when served as /robots.txt at the site origin.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+Disallow: /
